@@ -20,7 +20,8 @@ elif choice == "4":
     if b != 0:
         print("otvet:", a / b)
     else:
-        print("idi nahuy daun")
+        print("tupoy debil na 0 ne delyat")
 else:
-    print("takogo netu eblan")
+    print("takogo netu loh")
+
 
